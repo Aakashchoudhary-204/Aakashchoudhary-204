@@ -17,7 +17,7 @@
 <div align="center">
 
   [![github](https://img.icons8.com/fluency/48/github.png)](https://github.com/Aakashchoudhary-204) &nbsp;&nbsp;
-  [![instagram](https://img.icons8.com/fluency/48/instagram-new.png)](https://instagram.com/_aakashh4) &nbsp;&nbsp;
+  [![instagram](https://www.instagram.com/a.aakash28?bqrl=MXN3YzcxeTF0MnpvOA%3D%3D&utm_source=qr) &nbsp;&nbsp;
   [![telegram](https://img.icons8.com/fluency/48/telegram-app.png)](https://t.me/+918850050103) &nbsp;&nbsp;
   [![whatsapp](https://img.icons8.com/fluency/48/whatsapp.png)](https://wa.me/918850050103) &nbsp;&nbsp;
   [![gmail](https://img.icons8.com/fluency/48/gmail-new.png)](https://mail.google.com/mail/?view=cm&fs=1&to=aakashchoudhary131@gmail.com)
